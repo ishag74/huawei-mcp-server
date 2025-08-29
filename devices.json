@@ -1,0 +1,29 @@
+{
+      "R1": {
+        "ip": "IP_ADDRESS/HOSTNAME",
+        "port": 22,
+        "username": "user",
+        "auth": {
+            "type": "password",
+            "password": "password"
+        }
+    },
+    "R2": {
+        "ip": "IP_ADDRESS/HOSTNAME",
+        "port": 22,
+        "username": "user",
+        "auth": {
+            "type": "password",
+            "password": "password"
+        }
+      },
+    "R3": {
+        "ip": "IP_ADDRESS/HOSTNAME",
+        "port": 22,
+        "username": "user",
+        "auth": {
+            "type": "password",
+            "password": "password"
+        }
+    }
+}
